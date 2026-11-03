@@ -1,9 +1,13 @@
-# Virtual Environment
+# Virtual environments
 .venv/
+.venv_mmrotate/
+venv/
+env/
 
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
 
 # VS Code
 .vscode/
@@ -12,17 +16,37 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Dataset and annotations
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and generated annotations
 data/raw/
 data/processed/
 data/annotations/
 data/yolo_dataset/
+data/bitewing_dataset/
+data/faster_rcnn_dataset/
+data/mmrotate_dataset/
+data/mmrotate_dota/
 
-# Trained models
+# Model weights
 models/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
 
 # Training outputs
 runs/
+outputs/
+results/
 
 # Logs
 *.log
+
+# Temporary files
+*.tmp
+*.cache

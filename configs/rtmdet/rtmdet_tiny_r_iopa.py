@@ -1,4 +1,8 @@
 default_scope = 'mmrotate'
+custom_imports = dict(
+    imports=['mmrotate.datasets.transforms'],
+    allow_failed_imports=False
+)
 dataset_type = 'DOTADataset'
 data_root = (
     'C:/Users/LOQ/Documents/BtechProj/'
@@ -42,7 +46,7 @@ train_pipeline = [
     ),
 
     dict(
-        type='ConvertBoxType',
+        type='mmrotate.ConvertBoxType',
         box_type_mapping=dict(
             gt_bboxes='rbox'
         )
@@ -102,7 +106,7 @@ val_pipeline = [
     ),
 
     dict(
-        type='ConvertBoxType',
+        type='mmrotate.ConvertBoxType',
         box_type_mapping=dict(
             gt_bboxes='rbox'
         )
